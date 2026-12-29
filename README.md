@@ -78,4 +78,6 @@ A curated list of awesome programming language design, domain specific languages
 
 ## Homebrew
 
+- [Brakvo - Security-focused programming language with Spanish keywords, a Go interpreter and bytecode VM, and JavaScript/WebAssembly compilation targets, created in Puerto Rico](https://github.com/shaseypr/Brakvo)
+
 - [A C parser and interpreter written in Python](https://github.com/albertz/PyCParser)
